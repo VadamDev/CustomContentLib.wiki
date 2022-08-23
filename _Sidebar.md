@@ -5,10 +5,10 @@
 
 # Using CustomContentLib
 ## Items
-- Custom Items
-- Custom Foods
-- Custom Armors Parts
-- - Custom Armor Sets
+- Items
+- Foods
+- Armors Parts
+- - Armor Sets
 
 ## Blocks
 - Soon...
