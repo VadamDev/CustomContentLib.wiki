@@ -12,3 +12,6 @@
 
 ## Blocks
 - Soon...
+
+## Craftings
+- Soon...
