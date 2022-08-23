@@ -4,14 +4,14 @@
 - [Registration](https://github.com/VadamDev/VIAPICustomContentLib/wiki/Setup)
 
 # Using CustomContentLib
-## Items
+### Items
 - Items
 - Foods
 - Armors Parts
 - - Armor Sets
 
-## Blocks
+### Blocks
 - Soon...
 
-## Craftings
+### Craftings
 - Soon...
