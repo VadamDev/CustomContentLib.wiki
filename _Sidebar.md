@@ -14,5 +14,5 @@
 ### Blocks
 - Soon...
 
-### Craftings
+### Recipes
 - Soon...
