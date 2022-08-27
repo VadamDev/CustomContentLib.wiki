@@ -12,7 +12,16 @@
 - - Armor Sets
 
 ### Blocks
-- Soon...
+- Blocks
+- - Block _(Soon...)_
+- - Tile Entity _(Soon...)_
+- - Container _(Soon...)_
+- - Screen _(Soon...)_
+
+- Plants (Tree, Crops, Bush...)
+- - Soon... _(Soon...)_
+
+- Save Blocks data
 
 ### Recipes
-- Soon...
+- _Soon..._
