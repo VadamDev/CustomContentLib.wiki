@@ -7,6 +7,8 @@
 
 ### Items
 - Items
+- - Durability
+
 - Foods
 - Armors Parts
 - - Armor Sets
@@ -21,7 +23,7 @@
 - Plants (Tree, Crops, Bush...)
 - - Soon... _(Soon...)_
 
-- Save Blocks data
+- Save Blocks data _(Soon...)_
 
 ### Recipes
 - _Soon..._
