@@ -7,11 +7,10 @@
 
 ### Items
 - Items
-- - Durability
-
 - Foods
 - Armors Parts
 - - Armor Sets
+- Durability Provider
 
 ### Blocks
 - Blocks
