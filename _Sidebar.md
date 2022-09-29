@@ -16,13 +16,10 @@
 - Blocks
 - - Block _(Soon...)_
 - - Tile Entity _(Soon...)_
-- - Container _(Soon...)_
-- - Screen _(Soon...)_
 
 - Plants (Tree, Crops, Bush...)
 - - Soon... _(Soon...)_
 
-- Save Blocks data _(Soon...)_
-
 ### Recipes
-- _Soon..._
+- Shaped Recipe
+- Shapeless Recipe
