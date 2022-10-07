@@ -1,6 +1,3 @@
-Creating a custom food is really simple.
-
-Exemple :
 ```java
 public class ExempleFood extends CustomFood {
     public ExempleFood () {
