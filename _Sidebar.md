@@ -6,7 +6,7 @@
 ### Items
 - [Items](https://github.com/VadamDev/CustomContentLib/wiki/Items)
 - [Foods](https://github.com/VadamDev/CustomContentLib/wiki/Foods)
-- Armors Parts
+- [Armors Parts](https://github.com/VadamDev/CustomContentLib/wiki/Armors)
 - - Armor Sets
 - Durability Provider
 - - Durability Bar
