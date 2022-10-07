@@ -9,6 +9,7 @@
 - Armors Parts
 - - Armor Sets
 - Durability Provider
+- - Durability Bar
 
 ### Blocks
 - Blocks
