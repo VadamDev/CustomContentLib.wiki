@@ -15,9 +15,6 @@
 - - Block _(Soon...)_
 - - Tile Entity _(Soon...)_
 
-- Plants (Tree, Crops, Bush...)
-- - Soon... _(Soon...)_
-
 ### Recipes
 - Shaped Recipe
 - Shapeless Recipe
