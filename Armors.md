@@ -2,7 +2,7 @@
 public class ExempleHelmetItem extends CustomArmorPart {
     public ExempleHelmetItem() {
         //Note 1: The armor type is the base material of the armor (DIAMOND, IRON, etc...)
-        super(ArmorType.DIAMOND, ArmorPart.HELMET, "Exemple Custom Helmet", "lorem", "ipsum");
+        super(ArmorType.DIAMOND, ArmorPart.HELMET, "Exemple Custom Helmet", "lorem", "%bar%");
     }
 
     @Override
