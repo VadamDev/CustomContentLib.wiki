@@ -4,8 +4,8 @@
 # Using CustomContentLib
 
 ### Items
-- Items
-- Foods
+- [Items](https://github.com/VadamDev/CustomContentLib/wiki/Items)
+- [Foods](https://github.com/VadamDev/CustomContentLib/wiki/Foods)
 - Armors Parts
 - - Armor Sets
 - Durability Provider
