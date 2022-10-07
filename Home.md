@@ -38,4 +38,6 @@ public enum Items {
 }
 ```
 
+*NOTE: The registerAll method is called on the plugin start*
+
 For more information, see the rest of the wiki !
