@@ -1,6 +1,3 @@
-Creating custom items is really simple. 
-
-Exemple :
 ```java
 public class ExempleItem extends CustomItem {
     public ExempleItem () {
