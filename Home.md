@@ -1,3 +1,5 @@
+# This wiki is currently outdated, an updated version will be released soon
+
 # Introduction
 
 Custom Content Lib is a library for helping the creation of custom items and custom blocks in vanilla Minecraft. The goal is too be close as possible of minecraft modding.
