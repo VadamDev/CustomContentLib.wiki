@@ -1,4 +1,4 @@
-# This wiki is currently outdated, an updated version will be released soon
+## This wiki is currently outdated, an updated version will be released soon
 
 # Introduction
 
